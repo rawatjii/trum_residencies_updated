@@ -112,7 +112,7 @@ export default function Interiors() {
             <div className='lg:col-span-4 col-span-12 lg:text-center m-auto px-[30px]'>
               <img src={basePath + "/circle_blob.png"} alt="building blob" height={800} width={800} className='lg:hidden block absolute left-[0] top-[-297px] opacity-[.4] w-full w-[38%]' />
               <p className='mb-10'>
-              Step into the world of Trump®, where every detail speaks of powerful design and timeless sophistication. At Trump Residences Gurgaon, the interiors are not just crafted—they are curated for the elite, blending legendary craftsmanship with priceless artistry.
+              Step into the world of Trump®, where every detail speaks of powerful design and timeless sophistication. At Trump Residences Noida, the interiors are not just crafted—they are curated for the elite, blending legendary craftsmanship with priceless artistry.
               </p>
               <Bordered_button classNames={"lg:inline-block hidden"}>View More</Bordered_button>
             </div>

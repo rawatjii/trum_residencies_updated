@@ -17,7 +17,7 @@ export default function Header({ logoRedirectVia }) {
       <div className='custom_container  flex place-content-between items-center'>
         <Link href={'/'} className=''>
           <figure>
-            <img src={process.env.NEXT_PUBLIC_BASE_PATH + '/logo/logo.webp'} alt='logo' className='w-[75]' width={'120'} height={'200'} />
+            <img src={process.env.NEXT_PUBLIC_BASE_PATH + '/logo/logo.webp'} alt='logo' className='lg:w-[60] xl:w-[75]' width={'120'} height={'200'} />
           </figure>
         </Link>
         {/* <Bordered_button classNames="lg:flex hidden">
