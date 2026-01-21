@@ -46,10 +46,10 @@ export default function Form_sec({formVia}) {
             </div>
 
         <div className='text-center pb-[20px]  '>
-          <h6 className='text-[12px] lg:tracking-[1]  break-all' ><span className='text-[14px]'>Rera no.</span>  <span className='tracking-[2]'>RC/REP/HARERA/GGM/925/657/2025/28</span></h6>
-            <h6 className='my-5 text-[14px] md:tracking-[2] tracking-[2px]  break-all'>Website of RERA Authority: <span className='lg:inline-block block text-[12px] md:tracking-[normal] tracking-[2px]'>https://haryanarera.gov.in</span></h6>
+          <h6 className='text-[12px] lg:tracking-[1]  break-all' ><span className='text-[14px]'>Rera no.</span>  <span className='tracking-[2]'>UPRERAPRM221722</span></h6>
+            <h6 className='my-5 text-[14px] md:tracking-[2] tracking-[2px]  break-all'>Website of RERA Authority: <span className='lg:inline-block block text-[12px] md:tracking-[normal] tracking-[2px]'>WWW.UP-RERA.IN</span></h6>
             <p className='text-[10px]'>
-              <span className='font-[400]'>Disclaimer:</span>Smartworld Developers Private Limited makes available information and materials on this website (“Site”), subject to the following terms and conditions. By accessing this Site, you unconditionally, without limitation, agree to the terms and conditions as outlined in this Disclaimer. The Company reserves the right to change or amend these terms and conditions from time to time at its sole discretion and without any intimation to you or without notifying the same and that you shall be bound by any such change(s) so affected.
+              <span className='font-[400]'>Disclaimer:</span>Trump Towers Noida is not owned, developed or sold by Donald J. Trump, the Trump Organization or any of their affiliates. Lavish Buildmart Private Limited is the developer and promoter of Trump Towers Noida and uses the “Trump” name and mark under license from DT Marks Noida 94 LLC, which license is subject to the terms of the agreement between the parties.
               </p>
           <Link
             href={"disclaimer"}
@@ -57,7 +57,7 @@ export default function Form_sec({formVia}) {
           >
             Read More
           </Link>
-        <p className='text-center font-[400] tracking-[0] text-[12px]'>© Copyright 2025 - Trump® Tower Gurgaon | Design by GTF Technologies</p>
+        <p className='text-center font-[400] tracking-[0] text-[12px]'>© Copyright 2026 - Trump® Tower Noida | Design by <Link href="https://gtftechnologies.com/" target='_blank' className='underline uppercase'>GTF Technologies</Link></p>
         </div>
       </div>
       </div>

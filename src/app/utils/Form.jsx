@@ -118,9 +118,9 @@ export default function Form({ formId = 'SubmitQuery', via ,formVia}) {
         {via !== 1 && (
           <figure className='text-center'>
             <img 
-              src={process.env.NEXT_PUBLIC_BASE_PATH + '/logo.webp'} 
+              src={process.env.NEXT_PUBLIC_BASE_PATH + '/logo/logo.webp'} 
               alt='logo' 
-              className='w-[110px] m-auto mb-[10px]' 
+              className='w-[70px] m-auto mb-[10px]' 
               width={'80'} 
               height={'120'} 
             />

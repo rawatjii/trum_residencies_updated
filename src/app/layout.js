@@ -94,10 +94,10 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        <title>Trump Tower Gurgaon | Luxury Apartments in Sector 65</title>
+        <title>Trump Tower Noida | Luxury Apartments in Noida</title>
         <meta 
           name="description" 
-          content="Explore ultra-luxurious 3 & 4 BHK residences at Trump Tower Gurgaon, Sector 65. World-class amenities, skyline views, and premium lifestyle in the heart of Gurugram."
+          content="Explore ultra-luxurious 3 & 4 BHK residences at Trump Tower Noida, Sector 65. World-class amenities, skyline views, and premium lifestyle in the heart of Noida."
         />
         {renderGTMScripts()}
       

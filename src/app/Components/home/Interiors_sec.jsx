@@ -86,12 +86,12 @@ export default function Interiors() {
   let basePath = process.env.NEXT_PUBLIC_BASE_PATH;
 
   const sliderData = [
-    { image: 'slider_one', caption: 'Trump® World Tower, New York' },
-    { image: 'slider_two', caption: 'Trump® World Tower, New York' },
-    { image: 'slider_three', caption: 'Trump® Park Avenue, New York ' },
-    // { image: 'slider_four', caption: 'Trump Park Avenue, New York ' },
-    { image: 'slider_five', caption: 'Trump® Tower, Jeddah' },
-    { image: 'slider_six', caption: 'Trump® Tower, New York' }
+    { image: 'interior/double_height_living_room.webp', caption: 'Double Height Living Room' },
+    { image: 'interior/master-bedroom.webp', caption: 'Master Bedroom' },
+    { image: 'interior/sun_deck.webp', caption: 'Sun Deck' },
+    { image: 'interior/business_centre.webp', caption: 'Business Centre' },
+    { image: 'interior/club_arrival.webp', caption: 'Club Arrival' },
+    { image: 'interior/indoor_pool.webp', caption: 'Indoor Pool' },
   ];
 
 
@@ -142,7 +142,7 @@ export default function Interiors() {
                         <div className="w-full">
                           <img
                             className="w-full md:h-[350px] h-[250px] rounded-[6px] object-cover"
-                            src={`${basePath}/${image}.webp`}
+                            src={`${basePath}/${image}`}
                             alt={`Slide ${i}`}
                             width={1000}
                             height={667}

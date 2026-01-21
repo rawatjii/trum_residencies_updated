@@ -1,5 +1,5 @@
 "use client";
-import React, { useRef, useState,useEffect } from "react";
+import React, { useRef, useState, useEffect } from "react";
 import { useBannerAnimation } from "@/app/utils/SharedTimeline";
 import { useModal } from "@/app/hooks/modaContext";
 // import { MapPin } from 'lucide-react';
@@ -10,14 +10,14 @@ export default function Banner() {
   const textRef = useRef(null);
   // const { showText } = useBannerAnimation(videoRef, textRef);
 
-// const { isOpen, openModal, closeModal } = useModal();
+  // const { isOpen, openModal, closeModal } = useModal();
 
-  let basePath=process.env.NEXT_PUBLIC_BASE_PATH
-  let videoPath=process.env.NEXT_PUBLIC_BASE_PATH_VIDEO
+  let basePath = process.env.NEXT_PUBLIC_BASE_PATH
+  let videoPath = process.env.NEXT_PUBLIC_BASE_PATH_VIDEO
 
   return (
     <section className="relative " id="home">
-          <picture className="w-[100%] h-[100%] block">
+      {/* <picture className="w-[100%] h-[100%] block">
                 <source media="(min-width: 768px)" srcSet={basePath+`/banner.jpg`} />
                 <source media="(max-width: 767px)" srcSet={basePath+`/banner-mobile.jpg`} />  
                 <img
@@ -25,9 +25,13 @@ export default function Banner() {
                   alt="banner assets"
                   className="w-[100%] h-[100%] object-cover"
                 />
-          </picture>
-              {/* <img src={basePath+"/blob_cicle_banner.svg"} alt="building banner" className="absolute w-full  top-[-122px] left-[0] md:hidden"  height={"500"} width={"500"} /> */}
-                {/* <div
+          </picture> */}
+
+      <video className="w-full h-screen object-cover" autoPlay playsInline loop muted>
+        <source src={process.env.NEXT_PUBLIC_BASE_PATH_VIDEO + '/hero/hero-desktop.mp4'} />
+      </video>
+      {/* <img src={basePath+"/blob_cicle_banner.svg"} alt="building banner" className="absolute w-full  top-[-122px] left-[0] md:hidden"  height={"500"} width={"500"} /> */}
+      {/* <div
                   ref={textRef}
                   className={`z-[2] relative h-[calc(100%)] custom_container text-center flex flex-col  lg:pb-0 md:pt-0 pt-[20px]   justify-center lg:pb-10 place-items-center  ${
                     showText ? "opacity-100" : "opacity-0"
@@ -91,7 +95,7 @@ export default function Banner() {
                   muted>
                   <source src={videoPath+"/building_video.mp4"} type="video/mp4" />
                   Your browser does not support the video tag.
-              </video> */}            
+              </video> */}
     </section>
   );
 }
